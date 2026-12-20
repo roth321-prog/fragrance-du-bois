@@ -1,0 +1,16 @@
+{
+  "name": "Fragrance Du Bois — Owner Suite",
+  "short_name": "FDB Owner",
+  "description": "Orders, products, content and messages for Fragrance Du Bois.",
+  "start_url": "./admin.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#060b1c",
+  "theme_color": "#060b1c",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
