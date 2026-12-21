@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+# Demo: pages ask not to be listed (noindex) until showOnGoogle is true.
+Disallow: /admin.html
+
+Sitemap: https://roth321-prog.github.io/fragrance-du-bois/sitemap.xml
